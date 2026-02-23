@@ -1,0 +1,115 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background:
+    radial-gradient(circle at 10% 20%, rgba(34,211,238,0.15), transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(20,184,166,0.12), transparent 40%),
+    linear-gradient(135deg, #0f172a, #0b1120);
+  color: #e2e8f0;
+  min-height: 100vh;
+  padding: 80px 20px;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.gradient-text {
+  font-size: 50px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #22d3ee, #14b8a6, #0ea5e9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  margin-top: 15px;
+  color: #94a3b8;
+  font-size: 16px;
+}
+
+/* GRID */
+.grid {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+}
+
+/* CARD */
+.card {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(18px);
+  border-radius: 24px;
+  padding: 30px;
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: all 0.35s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(34, 211, 238, 0.5);
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.4);
+}
+
+/* USERNAME */
+.username {
+  font-weight: 600;
+  font-size: 16px;
+  color: #22d3ee;
+  margin-bottom: 15px;
+}
+
+/* CONTENT */
+.content {
+  color: #d1d5db;
+  margin-bottom: 25px;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* ACTIONS */
+.actions {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.actions a {
+  text-decoration: none;
+  color: #38bdf8;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.actions a:hover {
+  color: #7dd3fc;
+}
+
+/* DELETE BUTTON */
+.actions button {
+  background: linear-gradient(90deg, #ef4444, #f43f5e);
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.3s ease;
+}
+
+.actions button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}

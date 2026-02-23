@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PostIt</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <div class="bg-blur bg1"></div>
+  <div class="bg-blur bg2"></div>
+
+  <section class="hero">
+    <h1 class="gradient-text">PostIt</h1>
+    <p class="subtitle">A modern way to share your thoughts.</p>
+  </section>
+
+  <section class="grid">
+    <% for (let post of posts) { %>
+      <div class="card">
+        <div class="username">@<%= post.username %></div>
+        <p class="content"><%= post.content %></p>
+
+        <div class="actions">
+          <a href="/posts/<%= post.id %>">View</a>
+          <a href="/posts/<%= post.id %>/edit">Edit</a>
+
+          <form method="POST" action="/posts/<%= post.id %>?_method=DELETE">
+            <button type="submit">Delete</button>
+          </form>
+        </div>
+      </div>
+    <% } %>
+  </section>
+
+</body>
+</html>
